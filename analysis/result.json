@@ -1,23 +1,23 @@
 {
   "info": {
-    "created_at": "2026-12-28T08:49:42+09:00",
+    "created_at": "2026-12-29T11:56:40+09:00",
     "status": "수집 중 (남은 건은 다음 실행에서 이어서)",
     "progress": {
-      "낙찰 목록 남은 구간": 90,
-      "입찰공고 남은 구간": 84,
+      "낙찰 목록 남은 구간": 86,
+      "입찰공고 남은 구간": 11,
       "낙찰 공고": 812,
       "참여업체 수집": 751,
       "계약 수집": 784,
       "진행중(발주)": 0,
-      "진행중(입찰)": 273,
+      "진행중(입찰)": 279,
       "종료(낙찰)": 812,
-      "종료(유찰·취소)": 617,
+      "종료(유찰·취소)": 620,
       "운영중": 194
     },
     "calls": {
-      "낙찰정보": 0,
+      "낙찰정보": 31,
       "계약정보": 0,
-      "입찰공고": 93,
+      "입찰공고": 900,
       "발주계획": 0,
       "사전규격": 0
     },
@@ -70653,11 +70653,394 @@
       "링크": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=20231245776&bidPbancOrd=000"
     },
     {
-      "공고번호": "R26BK01924866-000",
+      "공고번호": "R26BK01927590-000",
       "구분": "용역",
       "상태": "진행중(입찰)",
       "운영중": "",
       "진행단계": "입찰 접수중",
+      "공고명": "2027년 부동산거래신고 통합 콜센터 수의시담 공고",
+      "키워드": "콜센터",
+      "발주기관": "한국부동산원",
+      "공고일": "2026-12-29",
+      "입찰마감일": "2026-12-30",
+      "개찰일": "2026-12-30",
+      "참가업체수": "",
+      "낙찰업체": "",
+      "금액": 1127000000,
+      "금액기준": "배정예산",
+      "낙찰금액": "",
+      "낙찰률": "",
+      "계약업체(공동수급)": "",
+      "계약일": "",
+      "계약금액": "",
+      "계약시작일": "",
+      "계약완료일": "",
+      "참여업체 수집": "개찰 전·조회 전",
+      "첨부": [
+        {
+          "name": "20261230 수의시담_안내문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927590&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        }
+      ],
+      "링크": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927590&bidPbancOrd=000"
+    },
+    {
+      "공고번호": "R26BK01926270-000",
+      "구분": "용역",
+      "상태": "진행중(입찰)",
+      "운영중": "",
+      "진행단계": "입찰 접수중",
+      "공고명": "2027~2028년 심리상담 및 직무스트레스 조사용역",
+      "키워드": "상담",
+      "발주기관": "서울시설공단",
+      "공고일": "2026-12-28",
+      "입찰마감일": "2027-01-19",
+      "개찰일": "2027-01-19",
+      "참가업체수": "",
+      "낙찰업체": "",
+      "금액": 161260000,
+      "금액기준": "배정예산",
+      "낙찰금액": "",
+      "낙찰률": "",
+      "계약업체(공동수급)": "",
+      "계약일": "",
+      "계약금액": "",
+      "계약시작일": "",
+      "계약완료일": "",
+      "참여업체 수집": "개찰 전·조회 전",
+      "첨부": [
+        {
+          "name": "1. 공고문_2027~2028년 심리상담 및 직무스트레스 조사용역.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926270&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "1. 공고문_2027~2028년 심리상담 및 직무스트레스 조사용역.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926270&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "2. 과업내용서(2027~28년 심리상담 및 직무스트레스 조사용역).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926270&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "3. 제안요청서(2027~28년 심리상담 및 직무스트레스 조사용역).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926270&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        },
+        {
+          "name": "4. 근로자권리보호이행서약서등.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926270&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
+        },
+        {
+          "name": "5. 단가내역서_ 산출기초조사서.xls",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926270&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=03"
+        },
+        {
+          "name": "6) 공공기관 사칭 범죄 주의 안내문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926270&bidPbancOrd=000&fileType=&fileSeq=7&prcmBsneSeCd=03"
+        }
+      ],
+      "링크": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926270&bidPbancOrd=000"
+    },
+    {
+      "공고번호": "R26BK01927026-000",
+      "구분": "용역",
+      "상태": "진행중(입찰)",
+      "운영중": "",
+      "진행단계": "입찰 접수중",
+      "공고명": "2027년 수원시 무인민원발급기 유지관리 용역",
+      "키워드": "민원",
+      "발주기관": "경기도 수원시",
+      "공고일": "2026-12-28",
+      "입찰마감일": "2026-12-29",
+      "개찰일": "2026-12-29",
+      "참가업체수": "",
+      "낙찰업체": "",
+      "금액": 326331000,
+      "금액기준": "배정예산",
+      "낙찰금액": "",
+      "낙찰률": "",
+      "계약업체(공동수급)": "",
+      "계약일": "",
+      "계약금액": "",
+      "계약시작일": "",
+      "계약완료일": "",
+      "참여업체 수집": "개찰 전·조회 전",
+      "첨부": [],
+      "링크": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927026&bidPbancOrd=000"
+    },
+    {
+      "공고번호": "R26BK01926815-000",
+      "구분": "용역",
+      "상태": "진행중(입찰)",
+      "운영중": "",
+      "진행단계": "입찰 접수중",
+      "공고명": "2027년 매력일자리 참여자 직무교육(C.돌봄·교육상담)",
+      "키워드": "상담",
+      "발주기관": "서울특별시",
+      "공고일": "2026-12-28",
+      "입찰마감일": "2027-01-08",
+      "개찰일": "2027-01-08",
+      "참가업체수": "",
+      "낙찰업체": "",
+      "금액": 727000000,
+      "금액기준": "배정예산",
+      "낙찰금액": "",
+      "낙찰률": "",
+      "계약업체(공동수급)": "",
+      "계약일": "",
+      "계약금액": "",
+      "계약시작일": "",
+      "계약완료일": "",
+      "참여업체 수집": "개찰 전·조회 전",
+      "첨부": [
+        {
+          "name": "입찰공고문(서울특별시 재무공고 제2026-2995호)(C.돌봄·교육상담).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926815&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "과업지시서(C.돌봄·교육상담).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926815&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "제안요청서(C.돌봄·교육상담).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926815&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "입찰공고문(서울특별시 재무공고 제2026-2995호)(C.돌봄·교육상담).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926815&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ],
+      "링크": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926815&bidPbancOrd=000"
+    },
+    {
+      "공고번호": "R26BK01926847-000",
+      "구분": "용역",
+      "상태": "진행중(입찰)",
+      "운영중": "",
+      "진행단계": "입찰 접수중",
+      "공고명": "자살예방상담전화(109) 2센터 운영지원 용역",
+      "키워드": "상담",
+      "발주기관": "한국생명존중희망재단",
+      "공고일": "2026-12-28",
+      "입찰마감일": "2027-01-08",
+      "개찰일": "2027-01-08",
+      "참가업체수": "",
+      "낙찰업체": "",
+      "금액": 1100000000,
+      "금액기준": "배정예산",
+      "낙찰금액": "",
+      "낙찰률": "",
+      "계약업체(공동수급)": "",
+      "계약일": "",
+      "계약금액": "",
+      "계약시작일": "",
+      "계약완료일": "",
+      "참여업체 수집": "개찰 전·조회 전",
+      "첨부": [
+        {
+          "name": "(제안요청서) 자살예방상담전화(109) 2센터 운영지원 용역.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926847&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "(별첨)한국생명존중희망재단 이전 물품별 상세 품목.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926847&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "긴급입찰 사유서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926847&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        },
+        {
+          "name": "(공고문) 자살예방상담전화(109) 2센터 운영지원 용역(재공고).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926847&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
+        },
+        {
+          "name": "(공고문) 자살예방상담전화(109) 2센터 운영지원 용역(재공고).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926847&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=03"
+        }
+      ],
+      "링크": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926847&bidPbancOrd=000"
+    },
+    {
+      "공고번호": "R26BK01926306-001",
+      "구분": "용역",
+      "상태": "종료(유찰·취소)",
+      "운영중": "",
+      "진행단계": "취소공고",
+      "공고명": "2027년 매력일자리 참여자 직무교육(C.돌봄·교육상담)",
+      "키워드": "상담",
+      "발주기관": "서울특별시",
+      "공고일": "2026-12-28",
+      "입찰마감일": "2027-01-08",
+      "개찰일": "2027-01-08",
+      "참가업체수": "",
+      "낙찰업체": "",
+      "금액": 727000000,
+      "금액기준": "배정예산",
+      "낙찰금액": "",
+      "낙찰률": "",
+      "계약업체(공동수급)": "",
+      "계약일": "",
+      "계약금액": "",
+      "계약시작일": "",
+      "계약완료일": "",
+      "참여업체 수집": "개찰 전·조회 전",
+      "첨부": [
+        {
+          "name": "입찰공고문(서울특별시 재무공고 제2026-2995호)(C.돌봄·교육상담).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926306&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "제안요청서(C.돌봄·교육상담).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926306&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "과업지시서(C.돌봄·교육상담).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926306&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "입찰공고문(서울특별시 재무공고 제2026-2995호)(C.돌봄·교육상담).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926306&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ],
+      "링크": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926306&bidPbancOrd=001"
+    },
+    {
+      "공고번호": "R26BK01926606-000",
+      "구분": "용역",
+      "상태": "진행중(입찰)",
+      "운영중": "",
+      "진행단계": "입찰 접수중",
+      "공고명": "2027년 24시간 외로움 상담콜 운영용역 재공고(긴급)",
+      "키워드": "상담",
+      "발주기관": "재단법인인천광역시사회서비스원",
+      "공고일": "2026-12-28",
+      "입찰마감일": "2027-01-08",
+      "개찰일": "2027-01-08",
+      "참가업체수": "",
+      "낙찰업체": "",
+      "금액": 818400000,
+      "금액기준": "배정예산",
+      "낙찰금액": "",
+      "낙찰률": "",
+      "계약업체(공동수급)": "",
+      "계약일": "",
+      "계약금액": "",
+      "계약시작일": "",
+      "계약완료일": "",
+      "참여업체 수집": "개찰 전·조회 전",
+      "첨부": [
+        {
+          "name": "1. 공고문(재공고)_2027년 24시간 외로움 상담콜 운영 용역.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926606&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "2. 제안요청서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926606&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "3. 입찰참가사용양식.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926606&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "1. 공고문(재공고)_2027년 24시간 외로움 상담콜 운영 용역.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926606&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ],
+      "링크": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926606&bidPbancOrd=000"
+    },
+    {
+      "공고번호": "R26BK01926276-001",
+      "구분": "용역",
+      "상태": "종료(유찰·취소)",
+      "운영중": "",
+      "진행단계": "취소공고",
+      "공고명": "2027년 서울 매력일자리 사업 직무교육기관 운영 용역(C.돌봄·교육상담)",
+      "키워드": "상담",
+      "발주기관": "서울특별시",
+      "공고일": "2026-12-28",
+      "입찰마감일": "2027-01-08",
+      "개찰일": "2027-01-08",
+      "참가업체수": "",
+      "낙찰업체": "",
+      "금액": 727000000,
+      "금액기준": "배정예산",
+      "낙찰금액": "",
+      "낙찰률": "",
+      "계약업체(공동수급)": "",
+      "계약일": "",
+      "계약금액": "",
+      "계약시작일": "",
+      "계약완료일": "",
+      "참여업체 수집": "개찰 전·조회 전",
+      "첨부": [
+        {
+          "name": "입찰공고문(서울특별시 재무공고 제2026-2995호)(C.돌봄·교육상담).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926276&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "제안요청서(C.돌봄·교육상담).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926276&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "과업지시서(C.돌봄·교육상담).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926276&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "입찰공고문(서울특별시 재무공고 제2026-2995호)(C.돌봄·교육상담).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926276&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ],
+      "링크": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926276&bidPbancOrd=001"
+    },
+    {
+      "공고번호": "R26BK01926222-001",
+      "구분": "용역",
+      "상태": "종료(유찰·취소)",
+      "운영중": "",
+      "진행단계": "취소공고",
+      "공고명": "2027년 서울 매력일자리 사업 직무교육기관 운영 용역(C.돌봄·교육상담)",
+      "키워드": "상담",
+      "발주기관": "서울특별시",
+      "공고일": "2026-12-28",
+      "입찰마감일": "2027-01-08",
+      "개찰일": "2027-01-08",
+      "참가업체수": "",
+      "낙찰업체": "",
+      "금액": 727000000,
+      "금액기준": "배정예산",
+      "낙찰금액": "",
+      "낙찰률": "",
+      "계약업체(공동수급)": "",
+      "계약일": "",
+      "계약금액": "",
+      "계약시작일": "",
+      "계약완료일": "",
+      "참여업체 수집": "개찰 전·조회 전",
+      "첨부": [
+        {
+          "name": "입찰공고문(서울특별시 재무공고 제2026-2995호)(C.돌봄·교육상담).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926222&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "제안요청서(C.돌봄·교육상담).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926222&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "과업지시서(C.돌봄·교육상담).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926222&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "입찰공고문(서울특별시 재무공고 제2026-2995호)(C.돌봄·교육상담).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926222&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ],
+      "링크": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926222&bidPbancOrd=001"
+    },
+    {
+      "공고번호": "R26BK01924866-000",
+      "구분": "용역",
+      "상태": "진행중(입찰)",
+      "운영중": "",
+      "진행단계": "개찰·평가·협상중",
       "공고명": "[수의시담] 2027~2028년 수용가정보시스템 및 사이버민원센터 유지관리 용역(긴급)(재공고)",
       "키워드": "민원",
       "발주기관": "인천광역시 상수도사업본부",
@@ -70684,7 +71067,7 @@
       "구분": "용역",
       "상태": "진행중(입찰)",
       "운영중": "",
-      "진행단계": "입찰 접수중",
+      "진행단계": "개찰·평가·협상중",
       "공고명": "2027-2028년 0079에듀콜센터 위탁운영",
       "키워드": "콜센터",
       "발주기관": "한국교육학술정보원",
@@ -71501,7 +71884,7 @@
       "구분": "용역",
       "상태": "진행중(입찰)",
       "운영중": "",
-      "진행단계": "입찰 접수중",
+      "진행단계": "개찰·평가·협상중",
       "공고명": "자살예방상담전화(109) 2센터 운영지원 용역",
       "키워드": "상담",
       "발주기관": "한국생명존중희망재단",
@@ -71756,7 +72139,7 @@
       "구분": "용역",
       "상태": "진행중(입찰)",
       "운영중": "",
-      "진행단계": "입찰 접수중",
+      "진행단계": "개찰·평가·협상중",
       "공고명": "2027년 24시간 외로움 상담콜 운영용역(긴급)",
       "키워드": "상담",
       "발주기관": "재단법인인천광역시사회서비스원",
@@ -72946,7 +73329,7 @@
       "구분": "용역",
       "상태": "진행중(입찰)",
       "운영중": "",
-      "진행단계": "입찰 접수중",
+      "진행단계": "개찰·평가·협상중",
       "공고명": "2027년 찾아가는 상담실 운영 용역",
       "키워드": "상담",
       "발주기관": "경상북도 소방본부",
@@ -248478,53 +248861,25 @@
     }
   ],
   "log": [
-    "[08:49:42] 조건: 키워드 ['상담', '채팅', '콜센터', '고객센터', '민원', 'AICC'] · 3년 · 낙찰 1.0억↑ · ['용역', '물품']",
-    "[08:49:42] 1-1) 입찰공고: 조회할 구간 84개 (종류 ['용역', '물품'] × 키워드 6개 × 월 단위)",
-    "[08:51:22]   [용역/상담] 2023-12-29~12-31 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[08:53:01]   [용역/상담] 2026-07-01~07-31 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[08:54:40]   [용역/상담] 2026-08-01~08-31 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[08:56:20]   [용역/상담] 2026-09-01~09-30 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[08:57:59]   [용역/상담] 2026-10-01~10-31 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[08:59:39]   [용역/상담] 2026-11-01~11-30 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:01:18]   [용역/상담] 2026-12-01~12-28 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:02:58]   [용역/채팅] 2023-12-29~12-31 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:04:37]   [용역/채팅] 2026-07-01~07-31 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:06:17]   [용역/채팅] 2026-08-01~08-31 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:07:57]   [용역/채팅] 2026-09-01~09-30 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:09:36]   [용역/채팅] 2026-10-01~10-31 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:11:16]   [용역/채팅] 2026-11-01~11-30 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:12:56]   [용역/채팅] 2026-12-01~12-28 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:14:35]   [용역/콜센터] 2023-12-29~12-31 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:16:15]   [용역/콜센터] 2026-07-01~07-31 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:17:55]   [용역/콜센터] 2026-08-01~08-31 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:19:34]   [용역/콜센터] 2026-09-01~09-30 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:21:14]   [용역/콜센터] 2026-10-01~10-31 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:22:54]   [용역/콜센터] 2026-11-01~11-30 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:24:33]   [용역/콜센터] 2026-12-01~12-28 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:26:13]   [용역/고객센터] 2023-12-29~12-31 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:27:53]   [용역/고객센터] 2026-07-01~07-31 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:29:32]   [용역/고객센터] 2026-08-01~08-31 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:31:11]   [용역/고객센터] 2026-09-01~09-30 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:32:51]   [용역/고객센터] 2026-10-01~10-31 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:34:31]   [용역/고객센터] 2026-11-01~11-30 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:36:11]   [용역/고객센터] 2026-12-01~12-28 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:37:50]   [용역/민원] 2023-12-29~12-31 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:39:30]   [용역/민원] 2026-07-01~07-31 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:41:09]   [용역/민원] 2026-08-01~08-31 실패: 연결 실패(3회): <urlopen error timed out>",
-    "[09:41:09]   완료 0 · 실패 31 · 남음 53 · 새 0건 (누적 3975건)",
-    "[09:41:09]   낙찰 전 진행중 공고가 있는 지난 구간 6개 재확인",
-    "[09:41:09] 1-2) 낙찰 목록: 조회할 구간 90개 (종류 ['용역', '물품'] × 키워드 6개 × 월 단위)",
-    "[09:41:09]   완료 0 · 실패 0 · 남음 90 · 새 0건 (누적 1982건)",
-    "[09:41:09] 0) 발주계획: 0건 확인 · 실패 0",
-    "[09:41:09] 0) 사전규격: 0건 확인 · 실패 0",
-    "[09:41:10] 조건에 맞는 낙찰 공고 812건 · 낙찰 전 입찰공고 890건",
-    "[09:41:10] 2) 참여업체: 조회할 공고 61건",
-    "[09:41:10]   0건 완료 · 실패 0 · 남음 61",
-    "[09:41:10] 3) 계약: 조회할 공고 284건",
-    "[09:41:10]   0건 완료 · 실패 0 · 남음 284",
-    "[09:41:10] 2-2) 진행중 입찰 참여업체(매일 갱신): 조회할 공고 251건",
-    "[09:41:10]   0건 완료 · 실패 0 · 남음 251",
-    "[09:41:10] API 호출: 낙찰정보 0회 · 계약정보 0회 · 입찰공고 93회 · 발주계획 0회 · 사전규격 0회",
-    "[09:41:10] 결과: 공고 1702건 · 업체 2965곳 · 참여기록 8989줄 · 수집 중 (남은 건은 다음 실행에서 이어서)"
+    "[11:56:40] 조건: 키워드 ['상담', '채팅', '콜센터', '고객센터', '민원', 'AICC'] · 3년 · 낙찰 1.0억↑ · ['용역', '물품']",
+    "[11:56:40] 1-1) 입찰공고: 조회할 구간 84개 (종류 ['용역', '물품'] × 키워드 6개 × 월 단위)",
+    "[12:45:07]   완료 73 · 실패 0 · 남음 11 · 새 14건 (누적 3989건)",
+    "[12:45:08]   낙찰 전 진행중 공고가 있는 지난 구간 5개 재확인",
+    "[12:45:08] 1-2) 낙찰 목록: 조회할 구간 89개 (종류 ['용역', '물품'] × 키워드 6개 × 월 단위)",
+    "[12:46:45]   완료 3 · 실패 0 · 남음 86 · 새 0건 (누적 1982건)",
+    "[12:46:45] 0) 발주계획: 0건 확인 · 실패 0",
+    "[12:46:45] 0) 사전규격: 0건 확인 · 실패 0",
+    "[12:46:46] 조건에 맞는 낙찰 공고 812건 · 낙찰 전 입찰공고 899건",
+    "[12:46:46] 2) 참여업체: 조회할 공고 61건",
+    "[12:46:46]   0건 완료 · 실패 0 · 남음 61",
+    "[12:46:46] 3) 계약: 조회할 공고 284건",
+    "[12:46:46]   0건 완료 · 실패 0 · 남음 284",
+    "[12:46:46] 2-2) 진행중 입찰 참여업체(매일 갱신): 조회할 공고 259건",
+    "[12:46:46]   0건 완료 · 실패 0 · 남음 259",
+    "[12:46:46] API 호출: 낙찰정보 31회 · 계약정보 0회 · 입찰공고 900회 · 발주계획 0회 · 사전규격 0회",
+    "[12:46:46]   응답 필드 [getBidPblancListInfoServcPPSSrch]: VAT, arsltApplDocRcptMthdNm, arsltCmptYn, arsltReqstdocRcptDt, asignBdgtAmt, befBidBbancNo, bfSpecRgstNo, bidBeginDt, bidClseDt, bidGrntymnyPaymntYn, bidMethdNm, bidNtceDt, bidNtceDtlUrl, bidNtceNm, bidNtceNo, bidNtceOrd, bidNtceUrl, bidPrceEvlRt, bidPrtcptFee, bidPrtcptFeePaymntYn, bidPrtcptLmtYn, bidQlfctRgstDt, bidWgrnteeRcptClseDt, brffcBidprcPermsnYn, chgDt, chgNtceRsn, cmmnSpldmdAgrmntClseDt, cmmnSpldmdAgrmntRcptdocMethd, cmmnSpldmdCorpRgnLmtYn, cmmnSpldmdMethdCd, cmmnSpldmdMethdNm, cntrctCnclsMthdNm, crdtrNm, dcmtgOprtnDt, dcmtgOprtnPlce, dminsttCd, dminsttNm, dminsttOfclEmailAdrs, drwtPrdprcNum, dsgntCmptYn, dtlsBidYn, exctvNm, indstrytyLmtYn, indutyVAT, infoBizYn, intrbidYn, jntcontrctDutyRgnNm1, jntcontrctDutyRgnNm2, jntcontrctDutyRgnNm3, mnfctYn, ntceDscrptYn, ntceInsttCd, ntceInsttNm, ntceInsttOfclEmailAdrs, ntceInsttOfclNm, ntceInsttOfclTelNo, ntceKindNm, ntceSpecDocUrl1, ntceSpecDocUrl10, ntceSpecDocUrl2, ntceSpecDocUrl3, ntceSpecDocUrl4, ntceSpecDocUrl5, ntceSpecDocUrl6, ntceSpecDocUrl7, ntceSpecDocUrl8, ntceSpecDocUrl9, ntceSpecFileNm1, ntceSpecFileNm10, ntceSpecFileNm2, ntceSpecFileNm3, ntceSpecFileNm4, ntceSpecFileNm5, ntceSpecFileNm6, ntceSpecFileNm7, ntceSpecFileNm8, ntceSpecFileNm9, opengDt, opengPlce, orderPlanUntyNo, ppswGnrlSrvceYn, pqApplDocRcptDt, pqApplDocRcptMthdNm, pqEvalYn, prdctClsfcLmtYn, prearngPrceDcsnMthdNm, presmptPrce, pubPrcrmntClsfcNm, pubPrcrmntClsfcNo, pubPrcrmntLrgClsfcNm, pubPrcrmntMidClsfcNm, purchsObjPrdctList, rbidOpengDt, rbidPermsnYn, reNtceYn, refNo, rgnDutyJntcontrctRt, rgnLmtBidLocplcJdgmBssCd, rgnLmtBidLocplcJdgmBssNm, rgstDt, rgstTyNm, rsrvtnPrceReMkngMthdNm, srvceDivNm, stdNtceDocUrl, sucsfbidLwltRate, sucsfbidMthdAppStd, sucsfbidMthdCd, sucsfbidMthdNm, techAbltEvlRt, totPrdprcNum, tpEvalApplClseDt, tpEvalApplMthdNm, tpEvalYn, untyNtceNo",
+    "[12:46:46]   응답 필드 [getBidPblancListInfoThngPPSSrch]: VAT, arsltApplDocRcptDt, arsltApplDocRcptMthdNm, asignBdgtAmt, befBidBbancNo, bfSpecRgstNo, bidBeginDt, bidClseDt, bidGrntymnyPaymntYn, bidMethdNm, bidNtceDt, bidNtceDtlUrl, bidNtceNm, bidNtceNo, bidNtceOrd, bidNtceUrl, bidPrceEvlRt, bidPrtcptFee, bidPrtcptFeePaymntYn, bidQlfctRgstDt, bidWgrnteeRcptClseDt, brffcBidprcPermsnYn, chgDt, chgNtceRsn, cmmnSpldmdAgrmntClseDt, cmmnSpldmdAgrmntRcptdocMethd, cmmnSpldmdCorpRgnLmtYn, cmmnSpldmdMethdCd, cmmnSpldmdMethdNm, cntrctCnclsMthdNm, crdtrNm, dlvrDaynum, dlvrTmlmtDt, dlvryCndtnNm, dminsttCd, dminsttNm, dminsttOfclEmailAdrs, drwtPrdprcNum, dsgntCmptYn, dtilPrdctClsfcNo, dtilPrdctClsfcNoNm, exctvNm, indstrytyLmtYn, indutyVAT, infoBizYn, intrbidYn, mnfctYn, ntceInsttCd, ntceInsttNm, ntceInsttOfclEmailAdrs, ntceInsttOfclNm, ntceInsttOfclTelNo, ntceKindNm, ntceSpecDocUrl1, ntceSpecDocUrl10, ntceSpecDocUrl2, ntceSpecDocUrl3, ntceSpecDocUrl4, ntceSpecDocUrl5, ntceSpecDocUrl6, ntceSpecDocUrl7, ntceSpecDocUrl8, ntceSpecDocUrl9, ntceSpecFileNm1, ntceSpecFileNm10, ntceSpecFileNm2, ntceSpecFileNm3, ntceSpecFileNm4, ntceSpecFileNm5, ntceSpecFileNm6, ntceSpecFileNm7, ntceSpecFileNm8, ntceSpecFileNm9, opengDt, opengPlce, orderPlanUntyNo, prdctClsfcLmtYn, prdctQty, prdctSpecNm, prdctUnit, prdctUprc, prearngPrceDcsnMthdNm, presmptPrce, purchsObjPrdctList, rbidOpengDt, rbidPermsnYn, reNtceYn, refNo, rgnLmtBidLocplcJdgmBssCd, rgnLmtBidLocplcJdgmBssNm, rgstDt, rgstTyNm, rsrvtnPrceReMkngMthdNm, stdNtceDocUrl, sucsfbidLwltRate, sucsfbidMthdAppStd, sucsfbidMthdCd, sucsfbidMthdNm, techAbltEvlRt, totPrdprcNum, untyNtceNo",
+    "[12:46:46]   응답 필드 [getScsbidListSttusServcPPSSrch]: bidClsfcNo, bidNtceNm, bidNtceNo, bidNtceOrd, bidwinnrAdrs, bidwinnrBizno, bidwinnrCeoNm, bidwinnrNm, bidwinnrTelNo, dminsttCd, dminsttNm, fnlSucsfCorpOfcl, fnlSucsfDate, ntceDivCd, prtcptCnum, rbidNo, rgstDt, rlOpengDt, sucsfbidAmt, sucsfbidRate",
+    "[12:46:46] 결과: 공고 1711건 · 업체 2965곳 · 참여기록 8989줄 · 수집 중 (남은 건은 다음 실행에서 이어서)"
   ]
 }
